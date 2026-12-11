@@ -1,0 +1,28 @@
+{
+  "name": "remotion-video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local programmatic video workbench powered by Remotion",
+  "scripts": {
+    "studio": "npx remotion studio",
+    "typecheck": "tsc --noEmit",
+    "list": "node scripts/render.mjs list"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/captions": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/media-utils": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.549",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}

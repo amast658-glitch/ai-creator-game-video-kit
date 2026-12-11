@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "flow-bridge": {
+      "command": "C:\\Users\\Administrator\\.workbuddy\\binaries\\node\\versions\\22.22.2\\node.exe",
+      "args": [
+        "${PLUGIN_ROOT}/server/mcp-server.mjs",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    },
+    "flow-chrome": {
+      "command": "C:\\Users\\Administrator\\.workbuddy\\binaries\\node\\versions\\22.22.2\\node.exe",
+      "args": [
+        "${PLUGIN_ROOT}/cdp/node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js",
+        "--executablePath=C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "--userDataDir=${PLUGIN_DATA}/chrome-profile",
+        "--workspace=D:\\videoout",
+        "--workspace=D:\\hajimi",
+        "--workspace=C:\\Users\\Administrator\\.gemini\\antigravity\\brain",
+        "--workspace=${PLUGIN_DATA}",
+        "--viewport=1366x900",
+        "--no-category-performance",
+        "--no-category-emulation",
+        "--no-category-memory",
+        "--no-usage-statistics",
+        "--idleTimeout=30m"
+      ]
+    }
+  }
+}

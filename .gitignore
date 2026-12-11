@@ -1,0 +1,45 @@
+# Dependencies & build artifacts
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+site-packages/
+
+# Runtime outputs, renders & local caches
+out/
+runs/
+work/
+test_runs/
+test_project/
+editor/
+tmp/
+data/
+chrome-profile/
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+
+# Large media & model weights
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.psd
+*.zip
+*.zipzi
+*.spine
+*.atlas
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.exe
+*.dll

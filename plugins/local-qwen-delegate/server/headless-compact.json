@@ -1,0 +1,28 @@
+{
+  "exe": "component:strata-q4-lite/strata-q4-lite",
+  "args": [
+    "--model",
+    "E:\\Strata\\Model\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-Compact.strata",
+    "--ple-gguf",
+    "E:\\Strata\\Model\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-PLE-Q4.gguf",
+    "--max-ctx",
+    "32768",
+    "--kv",
+    "int8",
+    "--vision",
+    "E:\\Strata\\Model\\models\\qwen4-35b-a3b\\Qwen4-35B-A3B-Vision.strata"
+  ],
+  "cwd": "E:\\Strata\\App\\control",
+  "tokenizer": "E:\\Strata\\Model\\packs\\qwen4-35b-a3b-compact\\tokenizer",
+  "model_name": "qwen4-35b-a3b-compact",
+  "arch": "qwen4exp_q4_lite",
+  "log": "C:\\Users\\Administrator\\AppData\\Local\\Strata\\install\\headless-qwen4.log",
+  "lib_dirs": [],
+  "port": 18500,
+  "idle_unload_s": 300,
+  "drafting": "off",
+  "effort": "high",
+  "thinking": "on",
+  "gpu": 0,
+  "shape_title": "Qwen Qwen4-35B-A3B"
+}

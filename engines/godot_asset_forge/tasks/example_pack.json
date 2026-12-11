@@ -1,0 +1,48 @@
+{
+  "pack": "dungeon_crawler",
+  "style": "handpainted",
+  "palette": "暗红、锈金、冷灰蓝",
+  "style_bible": "统一的手绘暗黑奇幻风格，厚涂质感，柔和顶光，环境色偏冷，轮廓清晰适合游戏内缩放",
+  "seed": 20261106,
+  "assets": [
+    {
+      "id": "potion_health",
+      "type": "icon",
+      "prompt": "一瓶圆形的红色治疗药水，软木塞，玻璃瓶身有金色包边与高光",
+      "tags": ["consumable", "heal"]
+    },
+    {
+      "id": "potion_mana",
+      "type": "icon",
+      "prompt": "一瓶细长颈的蓝色法力药水，银色瓶盖，瓶身刻有符文",
+      "tags": ["consumable", "mana"]
+    },
+    {
+      "id": "chest_wooden",
+      "type": "item",
+      "prompt": "一个古老的木质宝箱，铁质包角，箱盖微开露出金光",
+      "tags": ["prop", "loot"]
+    },
+    {
+      "id": "wall_stone",
+      "type": "tile",
+      "prompt": "潮湿的深灰色石墙，粗糙砖缝，苔藓点缀，四方连续",
+      "size": [512, 512],
+      "tile": [64, 64],
+      "tags": ["wall", "dungeon"]
+    },
+    {
+      "id": "hero_portrait",
+      "type": "portrait",
+      "prompt": "一位年轻的女性游侠，深棕色短发，绿色斗篷，眼神坚定",
+      "tags": ["character", "portrait"]
+    },
+    {
+      "id": "ui_button",
+      "type": "ui",
+      "prompt": "一个圆角矩形游戏按钮，暗铜色金属边框，深色石质表面，无文字",
+      "size": [512, 512],
+      "tags": ["ui"]
+    }
+  ]
+}

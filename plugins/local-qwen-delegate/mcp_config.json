@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "local-qwen-delegate": {
+      "command": "C:\\Users\\Administrator\\.workbuddy\\binaries\\node\\versions\\22.22.2\\node.exe",
+      "args": [
+        "C:\\Users\\Administrator\\.gemini\\config\\plugins\\local-qwen-delegate\\server\\mcp-server.mjs"
+      ],
+      "env": {
+        "STRATA_DESKTOP_URL": "http://127.0.0.1:47831",
+        "STRATA_HEADLESS_URL": "http://127.0.0.1:18500",
+        "STRATA_BASE_URL": "http://127.0.0.1:47831",
+        "STRATA_DEFAULT_MODEL": "qwen4-35b-a3b-compact",
+        "STRATA_AUTO_START": "true",
+        "STRATA_IDLE_UNLOAD_SECONDS": "300",
+        "STRATA_CONTROL_DIR": "E:\\Strata\\App\\control",
+        "STRATA_COMPONENTS_DIR": "C:\\Users\\Administrator\\AppData\\Local\\Strata\\components",
+        "STRATA_HEADLESS_CONFIG": "C:\\Users\\Administrator\\.gemini\\config\\plugins\\local-qwen-delegate\\server\\headless-compact.json",
+        "STRATA_API_KEY": ""
+      }
+    }
+  }
+}

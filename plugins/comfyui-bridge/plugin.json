@@ -1,0 +1,15 @@
+{
+  "name": "comfyui-bridge",
+  "displayName": "ComfyUI Bridge",
+  "version": "1.0.0",
+  "description": "Local ComfyUI MCP bridge for starting and monitoring ComfyUI, verifying workflows against live /object_info, managing 8GB GPU VRAM, uploading images, and executing API prompts cleanly outside terminal sandbox limits.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "启动本地 ComfyUI 并校验全部新工作流是否有缺失节点或模型",
+    "查看本地 ComfyUI 运行状态、显存占用和最新启动日志",
+    "用本地 ComfyUI 释放显存并列出当前可用的 Krea2 模型和 LoRA"
+  ],
+  "author": {
+    "name": "Local"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "video-storyboard",
+  "displayName": "Video Storyboard",
+  "version": "1.0.0",
+  "description": "Token-efficient video inspection via shot-boundary contact sheets, burned-in cell/timecode labels, loudness envelopes, subtitle alignment, zoom windows, and crisp single-frame capture.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用视频分镜帮我看看这个本地录屏第 3 分钟发生了什么",
+    "分析这个 B 站视频（BV 号）的核心画面和关键时间点",
+    "用 video_storyboard 检查我刚生成的长视频有没有画面漂移"
+  ],
+  "author": {
+    "name": "Local"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "aspect": "16:9",
+  "resolution": "720p",
+  "fps": 30,
+  "watermark": "Antigravity Studio",
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Remotion 程序化视频管线",
+      "subheading": "用 React 组件精确生成每一帧中文动效",
+      "durationSec": 2.0,
+      "transition": "fade"
+    },
+    {
+      "type": "bullets",
+      "heading": "核心工程优势",
+      "items": [
+        "帧级确定性渲染，改文案不重跑 AI 底片",
+        "原生中文排版与关键词高亮动效字幕",
+        "纯 CPU 渲染，与 ComfyUI 8GB 显存零冲突"
+      ],
+      "durationSec": 2.2,
+      "transition": "slide"
+    },
+    {
+      "type": "code",
+      "heading": "帧驱动插值示例",
+      "language": "tsx",
+      "highlightLines": [2, 3],
+      "code": "const frame = useCurrentFrame();\nconst opacity = interpolate(frame, [0, 15], [0, 1], { extrapolateRight: 'clamp' });\nreturn <div style={{ opacity }}>Hello Remotion</div>;",
+      "durationSec": 2.0,
+      "transition": "fade"
+    },
+    {
+      "type": "metrics",
+      "heading": "本地工作台就绪指标",
+      "metrics": [
+        { "label": "内置模板数", "value": 4, "unit": "套" },
+        { "label": "渲染帧率", "value": 30, "unit": "FPS" },
+        { "label": "GPU 显存占用", "value": 0, "unit": "GB" }
+      ],
+      "durationSec": 2.0,
+      "transition": "none"
+    }
+  ],
+  "captions": [
+    { "startSec": 0.2, "endSec": 2.0, "text": "欢迎使用本地 Remotion 视频工作台", "emphasis": "Remotion" },
+    { "startSec": 2.2, "endSec": 4.2, "text": "支持中文标题、卡片列表与代码高亮", "emphasis": "代码高亮" },
+    { "startSec": 4.5, "endSec": 7.0, "text": "轻松完成 AI 短片后期精装与交付", "emphasis": "后期精装" }
+  ]
+}

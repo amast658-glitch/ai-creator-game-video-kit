@@ -1,0 +1,6 @@
+{
+  "name": "work-progress",
+  "version": "1.0.0",
+  "description": "工作进度与后台任务实时可视化看板（MCP App）：侧栏/全屏实时追踪 Antigravity 步骤清单、后台进程日志与下载速度/ETA、本地千问4 (Strata) 与 ComfyUI 显存/内存占用、磁盘容量与自定义待办。",
+  "author": "local-custom"
+}

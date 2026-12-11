@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "video-storyboard": {
+      "command": "C:\\Users\\Administrator\\.workbuddy\\binaries\\node\\versions\\22.22.2\\node.exe",
+      "args": [
+        "C:\\Users\\Administrator\\.gemini\\config\\plugins\\video-storyboard\\server\\mcp-server.mjs"
+      ],
+      "env": {
+        "FFMPEG": "C:\\ffmpeg\\ffmpeg.exe"
+      }
+    }
+  }
+}

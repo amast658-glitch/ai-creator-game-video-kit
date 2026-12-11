@@ -1,0 +1,6 @@
+{
+  "name": "flow-bridge",
+  "version": "1.0.0",
+  "description": "Google Labs Flow（labs.google/fx/tools/flow）智能云地路由与本地图片/脚本桥接插件：自动评估走本地 ComfyUI 还是云端 Flow，将本机/ComfyUI/本地脚本图片一键预处理并中转至 Antigravity 浏览器沙箱上传区，并在生成后自动回收成品至 ComfyUI output/input 目录。",
+  "author": "local-custom"
+}

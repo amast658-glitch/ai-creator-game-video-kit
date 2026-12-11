@@ -1,0 +1,1 @@
+{"name":"flow-bridge-cdp","private":true,"dependencies":{"chrome-devtools-mcp":"^1.15.0"}}

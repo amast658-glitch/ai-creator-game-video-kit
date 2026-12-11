@@ -1,0 +1,15 @@
+{
+  "name": "local-qwen-delegate",
+  "displayName": "Local Qwen4 Delegate",
+  "version": "1.0.0",
+  "description": "Zero-quota local delegation bridge to Strata (Qwen4-35B-A3B-Compact) for mechanical high-token tasks: multi-file summarization and log compression, batch file/item transformation, local image OCR/vision inspection, and one-click VRAM unloading for ComfyUI coexistence on RTX 5060 8GB.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "检查本地千问4（Strata）运行状态与当前 RTX 5060 显存占用",
+    "用本地千问4批量总结指定目录的文档/日志并输出精简摘要",
+    "用本地千问4识别本地截图内容，或一键卸载千问4释放显存给 ComfyUI"
+  ],
+  "author": {
+    "name": "Local"
+  }
+}

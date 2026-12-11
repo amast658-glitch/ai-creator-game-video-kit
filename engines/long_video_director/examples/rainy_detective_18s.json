@@ -1,0 +1,56 @@
+{
+  "name": "rainy_detective_18s",
+  "aspect_ratio": "16:9",
+  "quality": "fast",
+  "style": "sfw",
+  "music": false,
+  "silent": false,
+  "seed": 2026120850,
+  "hero": {
+    "image": "D:\\videoout\\ComfyUI_windows_portable-G313\\ComfyUI\\output\\lvd_bench\\KF0_hero_00001_.png",
+    "prompt": "雨夜赛博复古东京小巷，撑透明雨伞的黑色短发女侦探，戴银色圆环耳钉，穿深卡其色长风衣与黑色高领毛衣，胸前挂复古黄铜怀表。"
+  },
+  "keyframes": [
+    {
+      "id": "kf_watch_closeup",
+      "source": "hero",
+      "edit_mode": "beside",
+      "image": "D:\\videoout\\ComfyUI_windows_portable-G313\\ComfyUI\\output\\lvd_bench\\KF1_beside_closeup_00001_.png",
+      "prompt": "近景特写，同一位黑发短发女侦探举起发出暖金色微光的复古黄铜怀表低头仔细查看。"
+    },
+    {
+      "id": "kf_alley_stride",
+      "source": "hero",
+      "edit_mode": "beside",
+      "prompt": "电影四分之三背影中景镜头，同一位来自参考图的黑发齐耳短发女侦探（同样面容轮廓、银色圆环耳钉、深卡其色风衣、黑色高领毛衣、右手透明雨伞），在同一个雨夜红灯笼与青蓝霓虹东京小巷中，她大步向前走入雨雾深处，同时微微回过头越过肩头望向镜头，眼神果断锐利，湿润青石板路面倒映红蓝霓虹，电影35mm浅景深胶片质感。"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_01_fl2v",
+      "mode": "fl2v",
+      "duration_s": 8,
+      "steps": 4,
+      "start_keyframe": "hero",
+      "end_keyframe": "kf_watch_closeup",
+      "h3_prompt": "subject_definitions:\n<Subject 1> 是黑发齐耳短发、戴银色耳钉、穿深卡其色风衣与黑色高领毛衣的东方女侦探，撑着透明雨伞。\n\nsummary:\n[first-last frame transition] 雨夜东京霓虹小巷，镜头从撑伞站在巷道中央的女侦探中景平滑推进至近景特写，她举起胸前复古黄铜怀表低头查看发光表盘，全程无背景音乐。\n\ndetailed_description:\n[Shot 1] At 00:00.000: 细雨中的东京霓虹小巷，红灯笼与拉面摊白雾飘散。<Subject 1> 撑着透明雨伞站在反光青石板上，缓缓抬起左手托起复古黄铜怀表，镜头极其平稳流畅地向前推进。\n[Shot 2] At 00:04.000: 镜头贴近 <Subject 1> 的脸庞与透明伞面，怀表表盖弹开泛起暖金色微光映照她的脸颊与眼睛，雨滴滑落伞沿，精准衔接尾帧特写。\n\noverall_soundscape:\n细腻雨滴敲打透明雨伞的沙沙声、远处拉面摊微弱蒸汽声、夜风低鸣，以及怀表轻巧弹开的一声清脆金属咔嗒声。\n\nnon_diegetic_music:\nN/A"
+    },
+    {
+      "id": "shot_02_i2v_handoff",
+      "mode": "i2v",
+      "duration_s": 5,
+      "steps": 4,
+      "seamless_from_prev": true,
+      "h3_prompt": "subject_definitions:\n<Subject 1> 是来自首帧特写中的同一位黑发短发女侦探，穿深卡其色风衣与黑色高领毛衣，撑透明雨伞，左手拿着发光的复古黄铜怀表。\n\nsummary:\n[continuous shot] 接续上一镜头特写尾帧，女侦探啪地合上黄铜怀表，眼中闪过锐利决断，微微抬头望向小巷深处，无背景音乐。\n\ndetailed_description:\n[Shot 1] At 00:00.000: 严格保持首帧近景特写构图、人物面容、风衣与透明雨伞完全一致。<Subject 1> 凝视发光怀表片刻，手指轻按啪地一声合上表盖，暖金光随之熄灭。\n[Shot 2] At 00:02.200: 她放下左手将怀表收回风衣内侧，缓缓抬起下巴，目光锐利坚定地望向镜头左侧的雨夜小巷深处，微风吹动额前几缕黑发，雨滴在伞面上持续滴落，镜头轻微左移跟焦。\n\noverall_soundscape:\n清晰干脆的金属表盖合上声、风衣布料轻微摩擦声，伴随持续的雨滴打伞声与湿润夜风声。\n\nnon_diegetic_music:\nN/A"
+    },
+    {
+      "id": "shot_03_ref2v_cut",
+      "mode": "ref2v",
+      "duration_s": 5,
+      "steps": 4,
+      "seamless_from_prev": false,
+      "ref_keyframes": ["hero", "kf_alley_stride"],
+      "h3_prompt": "subject_definitions:\n<Subject 1> 是来自 <Picture 1> 与 <Picture 2> 的同一位黑发齐耳短发女侦探，戴银色圆环耳钉，穿深卡其色长风衣与黑色高领毛衣，右手撑着透明雨伞。\n<Picture 1>（人物面容与服装基准）：fully_preserved - 保持同一人物五官、黑短发、耳钉、风衣与透明雨伞。\n<Picture 2>（镜头构图与侧背影姿态基准）：fully_preserved - 保持雨夜霓虹小巷四分之三背影构图与回眸氛围。\n\nsummary:\n[reference generation] 镜头硬切至雨夜东京小巷四分之三背影跟拍，女侦探撑伞大步走入霓虹雨雾深处并短促回眸一瞥，随后坚定前行，全程无背景音乐。\n\ndetailed_description:\n[Shot 1] At 00:00.000: 细雨飘洒的霓虹小巷，红灯笼与蓝红霓虹倒映在湿滑石板路。<Subject 1> 撑着透明雨伞从画面中央大步向巷道深处走去，风衣下摆随步伐轻摆，镜头以平稳低速跟拍。\n[Shot 2] At 00:02.200: <Subject 1> 脚步不停，微微向右回眸越过肩头冷峻地看了一眼镜头，随即转回头加快步伐融入远方氤氲蒸汽与霓虹光斑之中。\n\noverall_soundscape:\n皮鞋踩在湿润青石板水洼上清晰沉稳的脚步声、雨滴敲击透明雨伞的沙沙声与远处城市的微弱雨夜底噪。\n\nnon_diegetic_music:\nN/A"
+    }
+  ]
+}
